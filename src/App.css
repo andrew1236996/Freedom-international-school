@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+#background{
+    background-image: url(../src/assets/images/gabriel-vasiliu-XyLbBFbY-XM-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    
+}
